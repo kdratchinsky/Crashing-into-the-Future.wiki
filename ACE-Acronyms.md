@@ -1,7 +1,7 @@
 
 # General 
 
-ACE - Autonomous, Connected, Electric 
+ACE Vehicle - Autonomous, Connected, Electrified Vehicle; Recommend topical book "The Big Data Opportunity in our Driverless Future" by Evangelos Simoudis, Ph.D.
 
 # Safety 
 
@@ -14,6 +14,9 @@ SAE - Society of Automotive Engineers
 NHTSA - National Highway Traffic Safety Administration 
 
 FMVSS - Federal Motor Vehicle Safety Standard; Recent bill proposed to increase the FMVSS exemption caps from 2,500 vehicles to 100,000 vehicles cap on ACE vehicles deployed where Level 5 is defined by [SAE International's standard J3016](https://www.sae.org/misc/pdfs/automated_driving.pdf).
+
+DARPA - Defense Advanced Research Projects Agency; "For more than fifty years, DARPA has held to a singular and enduring mission: to make pivotal investments in breakthrough technologies for national security." [About Darpa](https://www.darpa.mil/about-us/about-darpa); From the launch of Sputnik in 1957 to the very first 2004 Autonomous Vehicle Grand Challenge and beyond, DARPA strives to make pivotal investments in breakthrough technologies for the purposes of national security. 
+
 
 # Computer Vision 
 
@@ -43,4 +46,15 @@ PB - Petabyte; 1PB = 1,024 terabytes
 V2V - Vehicle to Vehicle 
 
 V2I - Vehicle to Infrastructure 
+
+# Mapping
+
+GPS - Global Positioning System
+
+# Machine Intelligence 
+
+
+
+
+
 
