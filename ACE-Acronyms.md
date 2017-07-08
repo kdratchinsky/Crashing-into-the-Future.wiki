@@ -22,6 +22,8 @@ DARPA - Defense Advanced Research Projects Agency; "For more than fifty years, D
 
 # Big Data  
 
+
+
 OTA - Over the Air 
 
 OEM - Original Equipment Manufacturer 
@@ -47,7 +49,7 @@ V2V - Vehicle to Vehicle
 
 V2I - Vehicle to Infrastructure 
 
-# Mapping
+# [Why High-Definition Map Building is Important](https://www.nytimes.com/2017/03/02/automobiles/wheels/self-driving-cars-gps-maps.html)
 
 GPS - Global Positioning System
 
