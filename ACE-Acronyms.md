@@ -7,6 +7,14 @@ ACE Vehicle - Autonomous, Connected, Electrified Vehicle; Recommend topical book
 
 ADAS - Autonomous Driver-Assistance Systems
 
+LiDAR - Light Detection and Ranging; A laser pulse is sent out from the source and the time it takes each pulse to return is noted. LiDAR produce detailed 3D images which enable computer vision systems to differentiate objects around the vehicle.
+
+AEB - Connectivity,automatic emergency braking  
+
+FCW - Forward-Collision Warning
+
+LDW - lane-departure warning
+
 # Policy / Key Players / Governing Bodies 
 
 SAE - Society of Automotive Engineers 
